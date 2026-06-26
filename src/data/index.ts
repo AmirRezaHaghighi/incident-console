@@ -1,0 +1,1 @@
+export { mockIncidents } from './mockIncidents'
