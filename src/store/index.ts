@@ -1,2 +1,2 @@
 export { useIncidentStore } from './incidentStore'
-export { IncidentStoreProvider } from './incidentStoreProvider'
+export { IncidentStoreProvider } from './IncidentStoreProvider'
